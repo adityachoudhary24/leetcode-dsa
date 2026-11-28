@@ -83,6 +83,7 @@ My solutions to LeetCode problems in Python, organized by topic. Solving DSA con
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/adityachoudhary24/leetcode-dsa/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [3483-unique-3-digit-even-numbers](https://github.com/adityachoudhary24/leetcode-dsa/tree/master/3483-unique-3-digit-even-numbers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/adityachoudhary24/leetcode-dsa/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/adityachoudhary24/leetcode-dsa/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -128,6 +129,7 @@ My solutions to LeetCode problems in Python, organized by topic. Solving DSA con
 | [1096-brace-expansion-ii](https://github.com/adityachoudhary24/leetcode-dsa/tree/master/1096-brace-expansion-ii) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/adityachoudhary24/leetcode-dsa/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/adityachoudhary24/leetcode-dsa/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/adityachoudhary24/leetcode-dsa/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Counting Sort
 |  |
 | ------- |
@@ -165,4 +167,12 @@ My solutions to LeetCode problems in Python, organized by topic. Solving DSA con
 |  |
 | ------- |
 | [2413-smallest-even-multiple](https://github.com/adityachoudhary24/leetcode-dsa/tree/master/2413-smallest-even-multiple) |
+## Greedy
+|  |
+| ------- |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/adityachoudhary24/leetcode-dsa/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/adityachoudhary24/leetcode-dsa/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 <!---LeetCode Topics End-->
