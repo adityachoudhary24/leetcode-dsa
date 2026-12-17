@@ -83,6 +83,7 @@ My solutions to LeetCode problems in Python, organized by topic. Solving DSA con
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/adityachoudhary24/leetcode-dsa/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [3483-unique-3-digit-even-numbers](https://github.com/adityachoudhary24/leetcode-dsa/tree/master/3483-unique-3-digit-even-numbers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/adityachoudhary24/leetcode-dsa/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/adityachoudhary24/leetcode-dsa/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/adityachoudhary24/leetcode-dsa/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Hash Table
 |  |
@@ -148,6 +149,7 @@ My solutions to LeetCode problems in Python, organized by topic. Solving DSA con
 |  |
 | ------- |
 | [3483-unique-3-digit-even-numbers](https://github.com/adityachoudhary24/leetcode-dsa/tree/master/3483-unique-3-digit-even-numbers) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/adityachoudhary24/leetcode-dsa/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Backtracking
 |  |
 | ------- |
